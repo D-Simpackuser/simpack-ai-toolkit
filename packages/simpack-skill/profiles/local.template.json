@@ -1,0 +1,14 @@
+{
+  "mode": "local",
+  "installations": {
+    "2026.5": "${SIMPACK_2026_5}",
+    "2027": "${SIMPACK_2027}"
+  },
+  "qch": {
+    "2021x.6": "${SIMPACK_2021_QCH}"
+  },
+  "cache_root": "${SIMPACK_CACHE}",
+  "legacy_fts": "${SIMPACK_LEGACY_FTS}",
+  "allowed_roots": ["${SIMPACK_PROJECT}"],
+  "tutorial_roots": ["${SIMPACK_TUTORIALS}", "${SIMPACK_BLOG}", "${SIMPACK_SUBTITLES}"]
+}

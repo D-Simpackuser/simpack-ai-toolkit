@@ -1,0 +1,6 @@
+{
+  "mode": "public",
+  "installations": {
+    "2027": "${SIMPACK_2027}"
+  }
+}

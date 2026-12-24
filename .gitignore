@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.local.json
+*public*.json
+!packages/simpack-skill/profiles/public.example.json
+!packages/simpack-skill/profiles/local.template.json
+*.sqlite
+*.sqlite3
+*.qch
+*.spck
+*.log
+.DS_Store
+Thumbs.db
